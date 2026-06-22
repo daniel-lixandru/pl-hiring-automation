@@ -11,7 +11,7 @@ gem "tailwindcss-rails"
 gem "jbuilder"
 gem "solid_cache"
 gem "solid_queue"
-gem "view_component", "~> 3.0"
+gem "view_component", "~> 4.12"
 gem "pagy", "~> 8.0"
 gem "sentry-rails"
 gem "bootsnap", require: false
