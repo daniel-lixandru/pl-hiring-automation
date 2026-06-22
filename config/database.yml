@@ -85,20 +85,7 @@ test:
 # for a full overview on how database connection configuration can be specified.
 #
 production:
-  primary: &primary_production
+  primary:
     <<: *default
-    database: genuinedev114_production
-    username: genuinedev114
-    password: <%= ENV["GENUINEDEV114_DATABASE_PASSWORD"] %>
-  cache:
-    <<: *primary_production
-    database: genuinedev114_production_cache
-    migrations_paths: db/cache_migrate
-  queue:
-    <<: *primary_production
-    database: genuinedev114_production_queue
-    migrations_paths: db/queue_migrate
-  cable:
-    <<: *primary_production
-    database: genuinedev114_production_cable
-    migrations_paths: db/cable_migrate
+    # Railway (and most PaaS) provide a single connection string.
+    url: <%= ENV["DATABASE_URL"] %>

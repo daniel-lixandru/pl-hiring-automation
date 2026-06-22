@@ -2,7 +2,6 @@ if Rails.env.production?
   Sentry.init do |config|
     config.dsn = ENV['SENTRY_DSN']
     config.environment = Rails.env
-    config.rails.tracing_enabled = true
 
     # Performance monitoring
     config.traces_sample_rate = 0.5
