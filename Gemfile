@@ -15,7 +15,7 @@ gem "view_component", "~> 3.0"
 gem "pagy", "~> 8.0"
 gem "sentry-rails"
 gem "bootsnap", require: false
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.1"
 gem "tzinfo-data", platforms: %i[ windows jruby ]
 
 group :development, :test do
